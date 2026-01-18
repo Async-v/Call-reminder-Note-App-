@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Call Card Reminder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- LEFT CONTROLS -->
+  <div class="controls">
+    <button id="add-form" class="ctrl-btn">+</button>
+    <button id="upbtn" class="ctrl-btn">↑</button>
+    <button id="downbtn" class="ctrl-btn">↓</button>
+  </div>
+
+  <!-- CARD STACK -->
+  <div class="card-stack">
+
+  </div>
+
+  <!-- RIGHT PRIORITY COLORS -->
+  <div class="priority">
+    <span class="dot black"></span>
+    <span class="dot purple"></span>
+    <span class="dot orange"></span>
+    <span class="dot green"></span>
+  </div>
+
+</div>
+
+<!-- FORM MODAL -->
+<div id="form-container" class="modal hidden">
+  <form class="call-form">
+    <h2>New Call</h2>
+
+    <label>Image URL</label>
+    <input required type="text" placeholder="https://example.com/photo.jpg" />
+
+    <label>Full Name</label>
+    <input required type="text" placeholder="Enter full name" />
+
+    <label>Home Town</label>
+    <input required type="text" placeholder="Enter home town" />
+
+    <label>Purpose</label>
+    <input required type="text" placeholder="e.g. Quick appointment note" />
+
+    <label>Category</label>
+    <div class="category">
+      <label class="radio emergency">
+        <input required type="radio" name="category" value="emergency" /> Emergency
+      </label>
+      <label class="radio important">
+        <input required type="radio" name="category" value="important"/> Important
+      </label>
+      <label class="radio urgent">
+        <input required type="radio" name="category" value="urgent" /> Urgent
+      </label>
+      <label class="radio norush">
+        <input required type="radio" name="category" value="no-rush" /> No Rush
+      </label>
+    </div>
+
+    <button class="create-btn">Create Note</button>
+    <button type="button" class="close-btn">Close</button>
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

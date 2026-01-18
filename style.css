@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* APP LAYOUT */
+.app {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* CONTROLS */
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ctrl-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: white;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* CARD STACK */
+.card-stack {
+    position: relative;
+    width: 360px;
+    height: 240px;
+}
+
+.card {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.card-1 {
+    z-index: 3;
+}
+
+.card-2 {
+    transform: translateY(12px) scale(0.96);
+    opacity: 0.7;
+    z-index: 2;
+}
+
+.card-3 {
+    transform: translateY(24px) scale(0.92);
+    opacity: 0.5;
+    z-index: 1;
+}
+
+/* CARD CONTENT */
+.card-top {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 16px 0;
+}
+
+.label p,
+.value p {
+    margin: 4px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.left-text{
+    text-align: right;
+}
+
+.card-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.call-btn {
+    background: black;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+.msg-btn {
+    background: #eee;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+}
+
+/* PRIORITY DOTS */
+.priority {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+}
+
+.black {
+    background: black;
+}
+
+.purple {
+    background: #9b59b6;
+}
+
+.orange {
+    background: #f39c12;
+}
+
+.green {
+    background: #1abc9c;
+}
+
+/* MODAL FORM */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#form-container {
+    display: none;
+}
+
+.call-form {
+    background: white;
+    padding: 24px;
+    width: 400px;
+    border-radius: 18px;
+}
+
+.call-form h2 {
+    margin-bottom: 12px;
+}
+
+.call-form label {
+    display: block;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.call-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.category {
+    justify-self: left;
+    text-align: center;
+}
+
+.radio {
+    border: 2px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+
+.emergency {
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+
+.important {
+    border-color: #f39c12;
+    color: #f39c12;
+}
+
+.urgent {
+    border-color: #9b59b6;
+    color: #9b59b6;
+}
+
+.norush {
+    border-color: #7f8c8d;
+    color: #7f8c8d;
+}
+
+.create-btn {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background: black;
+    color: white;
+}
+
+.close-btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 12px;
+    border-radius: 20px;
+    border: none;
+    background: #ff4d4d;
+    color: white;
+}
